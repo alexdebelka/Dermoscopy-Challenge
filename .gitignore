@@ -1,0 +1,14 @@
+/.venv
+/GMM_simple.ipynb
+/Training_GroundTruth.csv
+/_Example_of_extracted_features_on_the_full_dataset.csv
+/all_image_features_without_rgb.csv
+/corrected_notebook_cell.py
+/important_features_summary.csv
+/test_data_merge.py
+/test_data_merge_fixed.py
+/top_features_summary.csv
+/updated_data_loading_cell.py
+/verify_labels.py
+/zero_perm_features_gb.csv
+/zero_perm_features_rf.csv
