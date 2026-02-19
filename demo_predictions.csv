@@ -1,0 +1,6 @@
+image_path,prediction,probability,confidence,threshold
+images/ISIC_0000025.jpg,Benign,0.61459655,0.38540345,0.65
+images/ISIC_0010236.jpg,Benign,0.483536,0.516464,0.65
+images/ISIC_0011128.jpg,Malignant,0.68833,0.68833,0.65
+images/ISIC_0000031.jpg,Malignant,0.9376357,0.9376357,0.65
+images/ISIC_0010222.jpg,Benign,0.32015806,0.67984194,0.65
